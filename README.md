@@ -1,5 +1,10 @@
 # EmuPresence
 
+[![CI](https://img.shields.io/github/actions/workflow/status/SPIN0ZAi/EmuPresence-Rich-Presence-for-Discord/ci-and-release.yml?branch=main&style=flat-square&label=CI)](https://github.com/SPIN0ZAi/EmuPresence-Rich-Presence-for-Discord/actions)
+[![Release](https://img.shields.io/github/v/release/SPIN0ZAi/EmuPresence-Rich-Presence-for-Discord?style=flat-square&label=Release)](https://github.com/SPIN0ZAi/EmuPresence-Rich-Presence-for-Discord/releases/latest)
+[![License](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
+![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6.svg?style=flat-square)
+
 Unified Discord Rich Presence for Windows emulators:
 
 - PCSX2
@@ -74,6 +79,16 @@ Run from source with:
 ```powershell
 python main_unified.py
 ```
+
+## Start on Windows Login (Optional)
+Press `Win + R`, run `shell:startup`, and drop a shortcut to `EmuPresence.exe` inside that folder.
+
+## Roadmap
+- Additional emulators: Dolphin, PPSSPP, Xenia, and RetroArch
+- Real-time Discord profile card screenshot/GIF showcase
+
+## License
+Distributed under the [MIT License](LICENSE).
 
 ## Notes
 
