@@ -31,7 +31,7 @@ class WindowInfo:
 
 # Matches:  "... | God of War II [SCES-55474] | 60 FPS"
 _FULL_RE = re.compile(
-    r"\|\s*(?P<title>[^|]+?)\s*\[(?P<serial>[A-Z]{2,4}[-_ ]?\d{3,5}(?:\.\d{1,2})?)\]",
+    r"\|\s*(?P<title>[^|]+?)\s*\[(?P<serial>[A-Z]{2,4}[-_ ]?\d{3,5}(?:\.\d{1,2})?)\](?:\s*\|\s*(?P<fps>\d+)\s*FPS)?",
     re.IGNORECASE,
 )
 

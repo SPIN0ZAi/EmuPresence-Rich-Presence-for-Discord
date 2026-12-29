@@ -111,7 +111,7 @@ class TestPresenceBuilder:
         info = _game_info(cover_url=None)
         state = _playing_state()
         payload = builder.build(state, info)
-        assert payload.large_image == "ps2_default"
+        assert payload.large_image is None
 
     def test_small_image_always_ps2_logo(self):
         builder = PresenceBuilder(_make_config())

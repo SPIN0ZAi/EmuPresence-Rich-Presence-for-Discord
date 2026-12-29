@@ -109,7 +109,7 @@ class TestDetectorDebounce:
     async def test_state_not_committed_before_debounce(self):
         """State change should not be committed in the first N seconds."""
         # Patch so PCSX2 appears running
-        with patch("detection.detector.is_pcsx2_running", return_value=True):
+        with patch("detection.detector.find_pcsx2_process", return_value=MagicMock(pid=1234)):
             with patch("detection.detector.detect_from_window", return_value=None):
                 detector = Detector()
                 detector._log_parser.state.serial = "SLUS-21548"
@@ -126,7 +126,7 @@ class TestDetectorDebounce:
     @pytest.mark.asyncio
     async def test_stopped_state_when_no_process(self):
         """STOPPED should be returned immediately when PCSX2 is not running."""
-        with patch("detection.detector.is_pcsx2_running", return_value=False):
+        with patch("detection.detector.find_pcsx2_process", return_value=None):
             detector = Detector()
             detector._log_parser._initialized = True
             with patch.object(detector._log_parser, "read_new_lines", AsyncMock(return_value=False)):
